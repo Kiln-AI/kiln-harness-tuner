@@ -1,9 +1,9 @@
 <p align="center">
     <a href="https://kiln.app">
         <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/d813a09e-3dc7-4423-aa6b-bcb8c19a2c5e">
-            <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/13cd1e73-8b58-4c95-870f-e8fc7235fe09">
-            <img width="360" alt="Kiln Harness Tuner Logo" src="https://github.com/user-attachments/assets/13cd1e73-8b58-4c95-870f-e8fc7235fe09">
+            <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/6b4d6fe7-b63c-4626-8483-4710d018cbb9">
+            <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e4948979-aad4-4439-9e67-e25bdd9fbc30">
+            <img width="360" alt="Kiln Harness Tuner Logo" src="https://github.com/user-attachments/assets/e4948979-aad4-4439-9e67-e25bdd9fbc30">
         </picture>
     </a>
 </p>
@@ -16,5 +16,7 @@
 </h4>
 
 <p align="center">
-  <a href="https://youtu.be/UJfpzHJc0PQ"><img width="420" alt="Kiln Harness Tuner: watch the demo" src="https://github.com/user-attachments/assets/1edd32c9-dd09-421e-bb23-b3dec18d3d92" /></a>
+  <a href="https://youtu.be/UJfpzHJc0PQ"><img width="420" alt="Kiln Harness Tuner: watch the demo" src="https://github.com/user-attachments/assets/653497c3-2fc7-49bc-9011-077ca3ec337f" /></a>
 </p>
+
+
