@@ -11,9 +11,10 @@
 <h3 align="center">
   Tune your agent's harness: tools, prompts, skills, model and hyperparams
 </h3>
-<h4 align="center">
-  Kiln Harness Tuner has moved to https://github.com/Kiln-AI/Kiln/tree/main/app/harness-tuner
-</h4>
+<div align="center">
+    
+  **Kiln Harness Tuner has moved to [our main repo](https://github.com/Kiln-AI/Kiln/tree/main/app/harness-tuner#readme)**
+</div>
 
 <p align="center">
   <a href="https://youtu.be/UJfpzHJc0PQ"><img width="420" alt="Kiln Harness Tuner: watch the demo" src="https://github.com/user-attachments/assets/653497c3-2fc7-49bc-9011-077ca3ec337f" /></a>
